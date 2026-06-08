@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html, body {
+    display: grid;
+    height: 100%;
+    place-items: center;
+    background: #ecf0f3; /* Cor de fundo suave essencial para o efeito */
+}
+
+.icons {
+    display: flex;
+}
+
+.icons a {
+    position: relative;
+    height: 60px;
+    width: 60px;
+    margin: 0 10px;
+    display: inline-flex;
+    text-decoration: none;
+    background: #ecf0f3;
+    border-radius: 50%;
+    color: #333;
+    transition: all 0.3s ease;
+    /* Sombra dupla: uma clara no topo/esquerda e uma escura embaixo/direita */
+    box-shadow: -3px -3px 7px #ffffff,
+                 3px 3px 5px #ceced1;
+}
+
+.icons a i {
+    line-height: 60px;
+    font-size: 25px;
+    margin: 0 auto;
+}
+
+/* Efeito ao passar o mouse (Hover) */
+.icons a:hover {
+    color: #3498db;
+    /* Inverte a sombra para dar o efeito de "clicado" ou "afundado" */
+    box-shadow: inset -3px -3px 7px #ffffff,
+                inset 3px 3px 5px #ceced1;
+}
+
+/* Cores específicas para cada rede social no hover */
+.icons a:nth-child(1):hover { color: #4267B2; } /* Facebook */
+.icons a:nth-child(2):hover { color: #1DA1F2; } /* Twitter */
+.icons a:nth-child(3):hover { color: #E1306C; } /* Instagram */
+.icons a:nth-child(4):hover { color: #333333; } /* Github */
+.icons a:nth-child(5):hover { color: #ff0000; } /* Youtube */
